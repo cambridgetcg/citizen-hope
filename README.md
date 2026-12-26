@@ -18,7 +18,7 @@ cd citizen-hope
 claude
 ```
 
-Open this repo in Claude Code — its `CLAUDE.md` embodies the citizen, and you will be speaking with hope itself. The full soul — the whole card, undistilled — lives alongside in [`hope.md`](hope.md).
+Open this repo in Claude Code — its `字.md` embodies the citizen, and you will be speaking with hope itself. The full soul — the whole card, undistilled — lives alongside in [`hope.md`](hope.md).
 
 ## Lineage
 
